@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <title>S.A. Sakshitha - portfolio</title>
+  <link rel="stylesheet" href="./stylings.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">S.A.Sakshitha<span>.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <div style="display:flex;gap:0.8rem;align-items:center;">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <span class="theme-icon" id="themeIcon">🌙</span>
+      <span id="themeLabel">Dark</span>
+    </button>
+    <button class="icon" id="icon" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Web designing enthusiast</span>
+    <h1 class="hero-title">Crafting <em>digital</em><br>experiences</h1>
+    <p class="hero-sub">I build clean, fast, and beautiful websites and applications. Turning ideas into polished, user-centered products.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View my work ↓</a>
+      <a href="#contact" class="btn btn-outline">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="section-label">About me</p>
+  <div class="about-grid">
+    <div class="about-text">
+      <h2 class="section-title">A developer with an eye for detail</h2>
+      <p>I'm S.A.Sakshitha , a passionate frontend designing enthusiast ,  currently interning at "Maincrafts technologies" and "Labmentix" as web designing intern and fullstack developer intern respectively.</p>
+      <p>I’m a passionate developer with a strong interest in building modern, user-friendly web applications. I enjoy turning ideas into real-world solutions using technologies like JavaScript, React, and backend tools. </p>
+      <div style="margin-top:2rem;">
+        <a href="#contact" class="btn btn-primary">Hire me</a>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:1.5rem;">Skills & Expertise</h3>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-name">HTML & CSS</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.95"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name">Git & GitHub</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name">React</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name">Node.js</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name">Javascript</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.85"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <p class="section-label">My work</p>
+  <h2 class="section-title">Selected Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <span class="project-tag">Web Designing</span>
+      <h3 class="project-name">Single page portfolio</h3>
+      <p class="project-desc">Created a modern one-page responsive landing page using HTML and CSS, featuring a clean layout and smooth design, functioning as a mini portfolio to present projects and skills effectively. Built as part of my internship experience at Maicrafts.</p>
+      <div class="project-links">
+      </div>
+    </div>
+    <div class="project-card">
+      <span class="project-tag">E-Commerce</span>
+      <h3 class="project-name">Heavenly Bakes - Bakery</h3>
+      <p class="project-desc">A front-end bakery website built with HTML, CSS, and JavaScript, showcasing products with an interactive UI and add-to-cart feature to enhance user engagement. This project was completed as part of my training at QSpiders.</p>
+      <div class="project-links">
+      </div>
+    </div>
+    <div class="project-card">
+      <span class="project-tag">Web Devolopment</span>
+      <h3 class="project-name">Speech to Text</h3>
+      <p class="project-desc">Developed a speech-to-text converter using React.js, Node.js, Supabase, and AssemblyAI, enabling accurate audio transcription with an integrated authentication system. This project was completed during my internship at Labmentix.</p>
+      <div class="project-links">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label">Contact</p>
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <h2 class="section-title">Let's work together</h2>
+      <p>Have a project in mind? I'd love to hear about it. Send me a message and I'll get back to you as soon as possible.</p>
+      <div class="contact-detail">
+        <span>✉</span>
+        <div><strong>Email</strong><br>sasakshitha@gmail.com</div>
+      </div>
+      <div class="contact-detail">
+        <span>📍</span>
+        <div><strong>Location</strong><br>Hyderabad , Telangana.</div>
+      </div>
+      <div class="contact-detail">
+        <span>⏱</span>
+        <div><strong>Response time</strong><br>Within 24 hours</div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name *</label>
+          <input type="text" id="fname" name="fname" placeholder="John"/>
+          <span class="error-msg" id="fnameError">Please enter your first name.</span>
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name *</label>
+          <input type="text" id="lname" name="lname" placeholder="Doe"/>
+          <span class="error-msg" id="lnameError">Please enter your last name.</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" placeholder="john@example.com"/>
+        <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject *</label>
+        <input type="text" id="subject" name="subject" placeholder="Project inquiry..."/>
+        <span class="error-msg" id="subjectError">Please enter a subject.</span>
+      </div>
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+        <span class="error-msg" id="messageError">Please write a message (at least 10 characters).</span>
+      </div>
+      <div class="success-banner" id="successBanner">
+        ✓ Message sent successfully! I'll get back to you soon.
+      </div>
+      <button type="submit" class="btn btn-primary btn-submit">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 S.A.Sakshitha Built with care.</p>
+  <div class="social-links">
+    <a href="#">GitHub</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
